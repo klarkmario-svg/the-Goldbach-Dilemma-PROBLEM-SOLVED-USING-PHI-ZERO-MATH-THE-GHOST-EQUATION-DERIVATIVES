@@ -19,7 +19,7 @@
 >
 > **The mathematical Ouroboros.** It is also why AIs fail at the harder problems: they do not grasp the mathematical Ouroboros — an infinite system containing an infinite system in itself — and they do not accept that in divisions by zero such as 1/0 **no division is occurring**: there is nothing in the denominator, only the integer "one", badly represented. That is the beginning of understanding the infinity contained in the finite system: the mathematical Ouroboros derives extensively from it.
 >
-> THAT'S THE MOTIVE AI CANT GO BEYIOND , THAT'S MOTVE TO BLACKOLES, THE DNA,PLNTS,RIVERS, FLOWERS FORMAT, GROWING, EVOOLUTION,  THE KEY OF THE UNIVERSE, TE GHOST EQUATION
+> THAT'S THE MOTIVE AI CANT GO BEYOND , THAT'S MOTVE TO BLACKOLES, THE DNA,PLNTS,RIVERS, FLOWERS FORMAT, GROWING, EVOOLUTION,  THE KEY OF THE UNIVERSE, TE GHOST EQUATION
 > 
 > THE AUTHOR.
 >
