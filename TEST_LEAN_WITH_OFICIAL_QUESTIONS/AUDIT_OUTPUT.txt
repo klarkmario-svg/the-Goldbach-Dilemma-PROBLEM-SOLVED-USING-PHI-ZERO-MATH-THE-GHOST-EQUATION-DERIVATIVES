@@ -1,0 +1,3 @@
+'pzf_goldbach' depends on axioms: [propext, sorryAx]
+'sanity_goldbach_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sanity_goldbach_6' depends on axioms: [propext, Classical.choice, Quot.sound]
