@@ -1,6 +1,13 @@
                Formal Verification of Goldbach's Conjecture via Phi-Zero Mathematics in Lean 4
 # pzf_bsd — the Birch and Swinnerton-Dyer Conjecture
  
+ .
+ 
+                                                                                    ATENTION
+!!!!!!Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay!!!!!!!!
+
+
+ 
 !!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ 'PAPER' AND MANUALS V0 E V1 OF PHI ZERO ANDGHOST EQUATION  FOUDATIONS::'Manual__Foundation' DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN THE OF PAPER IN RESULTS IN THE VERY END !!!
                                             I AM CONSTANTLY INPRUVING THIS MATERIASL
 
