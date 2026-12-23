@@ -23,7 +23,7 @@
 > 
 > THE AUTHOR.
 >
-                                            I AM CONSTANTLY INPRUVING THIS MATERIASL
+                                       
 
 Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
 problem package **bsd** (Article 7 of 9). Part of the
